@@ -1,0 +1,7 @@
+appointment_id,consultation_id,doctor_id,patient_email,patient_name,appointment_date,appointment_time,duration_minutes,status,created_at,notes
+APT-B07695A3,CONS-20251112084229,DOC-20AD3AA5,squeeze@gmail.com,Sqeeze,2025-11-13,10:00,30,Consultation for meningioma,pending,2025-11-12T09:04:18.168625
+APT-38E04352,CONS-20251112135444,DOC-4A0E56AF,patient@gmail.com,Patient,2025-11-14,11:00,30,Consultation for no tumor,pending,2025-11-12T14:02:02.129480
+APT-420E70BB,CONS-20251128061911,DOC-4A0E56AF,patient@gmail.com,Patient,2025-11-30,12:00,30,Consultation for meningioma,pending,2025-11-28T06:20:05.189733
+APT-0C752774,CONS-20251227092406,DOC-AB4C8C0D,test@gmail.com,Test,2025-12-29,11:00,30,Consultation for glioma,pending,2025-12-27T09:25:09.130774
+APT-24B21102,CONS-20260430105531,DOC-F0BAFB9F,shubham@gmail.com,Shubham Devkar,2026-05-05,14:00,30,Consultation for glioma,pending,2026-04-30T10:57:38.523254
+APT-4FC43A4D,CONS-20260430145746,DOC-F0BAFB9F,falguni@gmail.com,Falguni ,2026-05-01,12:00,30,Consultation for glioma,pending,2026-04-30T14:58:44.630207

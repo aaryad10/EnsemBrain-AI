@@ -1,0 +1,6 @@
+doctor_id,email,password_hash,name,specialization,location,city,state,experience_years,qualification,consultation_fee,available,phone,registration_date,verified
+DOC-20AD3AA5,shubh@gmail.com,9a900403ac313ba27a1bc81f0932652b8020dac92c234d98fa0b06bf0040ecfd,Shubham,Pediatric Neurologist,Katraj,Pune,Maharashtra,10,MBBS,400.0,True,1234567890,2025-11-11 22:56:10,False
+DOC-4A0E56AF,doctor@gmail.com,9a900403ac313ba27a1bc81f0932652b8020dac92c234d98fa0b06bf0040ecfd,Doctor,Pediatric Neurologist,Wakad,Pune,Maharashtra,25,Mbbs,3000.0,True,1234567890,2025-11-12 13:34:27,False
+DOC-AB4C8C0D,testdoc@gmail.com,9a900403ac313ba27a1bc81f0932652b8020dac92c234d98fa0b06bf0040ecfd,Doctor,Neuro-Oncologist,Wakad Specialty Hospital,Pune,Maharashtra,7,"MBBS, MD(Neurology)",200.0,True,9087654321,2025-12-27 09:22:45,False
+DOC-6368D283,sharanya.pankhraj@vit.edu,9a900403ac313ba27a1bc81f0932652b8020dac92c234d98fa0b06bf0040ecfd,Sharannya Pankhraj,Neurosurgeon,123 Medical Street,Mumbai ,Maharashtra,5,"MBBS, MD",500.0,True,9876543210,2026-02-13 10:45:27,False
+DOC-F0BAFB9F,smita@gmail.com,9a900403ac313ba27a1bc81f0932652b8020dac92c234d98fa0b06bf0040ecfd,Dr. Smita Bhosale,Neuro-Oncologist,123 Medical Street,"Wakad, Pune",Maharashtra,12,"MBBS, MD",500.0,True,+91 9320761875,2026-04-30 10:51:21,False
