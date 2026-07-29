@@ -102,7 +102,7 @@ export default function PatientChatPage() {
 
   const fetchConsultationDetails = async () => {
     try {
-      const response = await axios.get(`http://localhost:8000/consultation/${consultationId}`);
+      const response = await axios.get(`https://ensembrain-ai.onrender.com/consultation/${consultationId}`);
       if (response.data.status === "success") {
         setConsultation(response.data.consultation);
         setDoctor(response.data.doctor);
@@ -114,7 +114,7 @@ export default function PatientChatPage() {
 
   const fetchMessages = async () => {
     try {
-      const response = await axios.get(`http://localhost:8000/messages/${consultationId}`, {
+      const response = await axios.get(`https://ensembrain-ai.onrender.com/messages/${consultationId}`, {
         params: { user_type: "patient" }
       });
       if (response.data.status === "success") {
@@ -134,7 +134,7 @@ export default function PatientChatPage() {
     setIsSending(true);
 
     try {
-      const response = await axios.post("http://localhost:8000/message/send", {
+      const response = await axios.post("https://ensembrain-ai.onrender.com/message/send", {
         consultation_id: consultationId,
         sender_type: "patient",
         sender_id: patientEmail,
@@ -209,7 +209,7 @@ export default function PatientChatPage() {
             {/* Existing Report Button */}
             {consultation?.report_id && (
               <button
-                onClick={() => window.open(`http://localhost:8000/download-report/${consultation.report_id}`, '_blank')}
+                onClick={() => window.open(`https://ensembrain-ai.onrender.com/download-report/${consultation.report_id}`, '_blank')}
                 className="px-4 py-2 rounded-lg border border-blue-200 text-blue-600 hover:bg-blue-50 dark:border-gray-700 dark:text-blue-300 flex items-center gap-2"
               >
                 <FileText size={18} />

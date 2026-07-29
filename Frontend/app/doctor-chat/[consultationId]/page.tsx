@@ -98,7 +98,7 @@
 
 //   const fetchConsultationDetails = async () => {
 //     try {
-//       const response = await axios.get(`http://localhost:8000/consultation/${consultationId}`);
+//       const response = await axios.get(`https://ensembrain-ai.onrender.com/consultation/${consultationId}`);
 //       if (response.data.status === "success") {
 //         setConsultation(response.data.consultation);
 //         setClinicalInsights(response.data.clinical_insights);  // ADD THIS
@@ -110,7 +110,7 @@
 
 //   const fetchMessages = async () => {
 //     try {
-//       const response = await axios.get(`http://localhost:8000/messages/${consultationId}`, {
+//       const response = await axios.get(`https://ensembrain-ai.onrender.com/messages/${consultationId}`, {
 //         params: { user_type: "doctor" }
 //       });
 //       if (response.data.status === "success") {
@@ -131,7 +131,7 @@
 //     const doctorId = localStorage.getItem("doctor_id");
 
 //     try {
-//       const response = await axios.post("http://localhost:8000/message/send", {
+//       const response = await axios.post("https://ensembrain-ai.onrender.com/message/send", {
 //         consultation_id: consultationId,
 //         sender_type: "doctor",
 //         sender_id: doctorId,
@@ -209,7 +209,7 @@
 //       <button
 //         onClick={() => {
 //           if (consultation?.report_id) {
-//             window.open(`http://localhost:8000/download-report/${consultation.report_id}`, '_blank');
+//             window.open(`https://ensembrain-ai.onrender.com/download-report/${consultation.report_id}`, '_blank');
 //           } else {
 //             alert("Report not available for this consultation");
 //           }
@@ -491,7 +491,7 @@
 //             {/* Download Report Button */}
 //             {consultation?.report_id && (
 //               <button
-//                 onClick={() => window.open(`http://localhost:8000/download-report/${consultation.report_id}`, '_blank')}
+//                 onClick={() => window.open(`https://ensembrain-ai.onrender.com/download-report/${consultation.report_id}`, '_blank')}
 //                 className="w-full py-3 px-4 rounded-lg text-white bg-gradient-to-r from-blue-600 to-purple-600 hover:opacity-95 flex items-center justify-center gap-2"
 //               >
 //                 <FileText size={20} />
@@ -627,7 +627,7 @@ export default function DoctorChatPage() {
 
   const fetchConsultationDetails = async () => {
     try {
-      const response = await axios.get(`http://localhost:8000/consultation/${consultationId}`);
+      const response = await axios.get(`https://ensembrain-ai.onrender.com/consultation/${consultationId}`);
       console.log("📋 Consultation response:", response.data);
       
       if (response.data.status === "success") {
@@ -644,7 +644,7 @@ export default function DoctorChatPage() {
 
   const fetchMessages = async () => {
     try {
-      const response = await axios.get(`http://localhost:8000/messages/${consultationId}`, {
+      const response = await axios.get(`https://ensembrain-ai.onrender.com/messages/${consultationId}`, {
         params: { user_type: "doctor" }
       });
       if (response.data.status === "success") {
@@ -663,7 +663,7 @@ export default function DoctorChatPage() {
     const doctorId = localStorage.getItem("doctor_id");
 
     try {
-      const response = await axios.post("http://localhost:8000/message/send", {
+      const response = await axios.post("https://ensembrain-ai.onrender.com/message/send", {
         consultation_id: consultationId,
         sender_type: "doctor",
         sender_id: doctorId,
@@ -740,7 +740,7 @@ export default function DoctorChatPage() {
             <button
               onClick={() => {
                 if (consultation?.report_id) {
-                  window.open(`http://localhost:8000/download-report/${consultation.report_id}`, '_blank');
+                  window.open(`https://ensembrain-ai.onrender.com/download-report/${consultation.report_id}`, '_blank');
                 } else {
                   alert("Report not available for this consultation");
                 }
@@ -1079,7 +1079,7 @@ export default function DoctorChatPage() {
               {/* Download Report Button */}
               {consultation?.report_id && (
                 <button
-                  onClick={() => window.open(`http://localhost:8000/download-report/${consultation.report_id}`, '_blank')}
+                  onClick={() => window.open(`https://ensembrain-ai.onrender.com/download-report/${consultation.report_id}`, '_blank')}
                   className="w-full py-3 px-4 rounded-lg text-white bg-gradient-to-r from-blue-600 to-purple-600 hover:opacity-95 flex items-center justify-center gap-2 transition-all"
                 >
                   <FileText size={20} />

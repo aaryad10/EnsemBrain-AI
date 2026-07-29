@@ -230,7 +230,7 @@ export default function HomePage() {
   try {
     const token = localStorage.getItem("token");
     
-    const response = await axios.post("http://localhost:8000/upload", formData, {
+    const response = await axios.post("https://ensembrain-ai.onrender.com/upload", formData, {
       headers: {
         Authorization: `Bearer ${token}`,
         "Content-Type": "multipart/form-data"
@@ -287,7 +287,7 @@ export default function HomePage() {
       errorMessage = err.response.data?.detail || err.response.data?.message || `Server error: ${err.response.status}`;
     } else if (err.request) {
       // Request made but no response
-      errorMessage = "Cannot connect to server. Please check if the backend is running on http://localhost:8000";
+      errorMessage = "Cannot connect to server. Please check if the backend is running on https://ensembrain-ai.onrender.com";
     } else {
       // Something else happened
       errorMessage = err.message || "An unexpected error occurred";

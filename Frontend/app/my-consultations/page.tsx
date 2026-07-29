@@ -65,7 +65,7 @@ export default function MyConsultationsPage() {
 
   const fetchConsultations = async (email: string) => {
     try {
-      const response = await axios.get(`http://localhost:8000/patient/consultations/${email}`);
+      const response = await axios.get(`https://ensembrain-ai.onrender.com/patient/consultations/${email}`);
       if (response.data.status === "success") {
         setConsultations(response.data.consultations);
       }

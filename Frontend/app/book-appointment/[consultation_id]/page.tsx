@@ -71,7 +71,7 @@ export default function BookAppointmentPage() {
 
   const fetchConsultationDetails = async () => {
     try {
-      const response = await axios.get(`http://localhost:8000/consultation/${consultationId}`);
+      const response = await axios.get(`https://ensembrain-ai.onrender.com/consultation/${consultationId}`);
       if (response.data.status === "success") {
         setConsultation(response.data.consultation);
         setDoctor(response.data.doctor);
@@ -90,7 +90,7 @@ export default function BookAppointmentPage() {
 
     try {
       const response = await axios.get(
-        `http://localhost:8000/doctor/${consultation?.doctor_id}/availability`,
+        `https://ensembrain-ai.onrender.com/doctor/${consultation?.doctor_id}/availability`,
         { params: { date: selectedDate } }
       );
 
@@ -113,7 +113,7 @@ export default function BookAppointmentPage() {
     setError(null);
 
     try {
-      const response = await axios.post("http://localhost:8000/appointment/book", {
+      const response = await axios.post("https://ensembrain-ai.onrender.com/appointment/book", {
         consultation_id: consultationId,
         doctor_id: consultation.doctor_id,
         patient_email: consultation.patient_email,

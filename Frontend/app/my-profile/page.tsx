@@ -60,7 +60,7 @@ export default function MyProfilePage() {
 
     try {
       // Load profile
-      const profileRes = await axios.get(`http://localhost:8000/patient/profile/${patientEmail}`, {
+      const profileRes = await axios.get(`https://ensembrain-ai.onrender.com/patient/profile/${patientEmail}`, {
         headers: { Authorization: `Bearer ${token}` }
       })
 
@@ -71,7 +71,7 @@ export default function MyProfilePage() {
       }
 
       // Load scan history
-      const scansRes = await axios.get(`http://localhost:8000/patient/scans/${patientEmail}`, {
+      const scansRes = await axios.get(`https://ensembrain-ai.onrender.com/patient/scans/${patientEmail}`, {
         headers: { Authorization: `Bearer ${token}` }
       })
 
@@ -96,7 +96,7 @@ export default function MyProfilePage() {
     try {
       const token = localStorage.getItem("token")
       const response = await axios.put(
-        "http://localhost:8000/patient/profile",
+        "https://ensembrain-ai.onrender.com/patient/profile",
         {
           email: editedDetails.email,
           name: editedDetails.name,
@@ -385,7 +385,7 @@ export default function MyProfilePage() {
                         </button>
                         {scan.report_id && (
                           <button
-                            onClick={() => window.open(`http://localhost:8000/download-report/${scan.report_id}`, "_blank")}
+                            onClick={() => window.open(`https://ensembrain-ai.onrender.com/download-report/${scan.report_id}`, "_blank")}
                             className="px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700 transition-all text-sm"
                           >
                             Download Report

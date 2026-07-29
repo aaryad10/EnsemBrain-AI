@@ -187,7 +187,7 @@ function LoginView({ onLogin, onSwitchToRegister }: {
     setIsLoading(true);
 
     try {
-      const response = await fetch("http://localhost:8000/doctor/login", {
+      const response = await fetch("https://ensembrain-ai.onrender.com/doctor/login", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -381,7 +381,7 @@ function RegisterView({ onRegister, onSwitchToLogin }: {
     setIsLoading(true);
 
     try {
-      const response = await fetch("http://localhost:8000/doctor/register", {
+      const response = await fetch("https://ensembrain-ai.onrender.com/doctor/register", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -698,7 +698,7 @@ function DashboardView({ doctorId, doctorName }: { doctorId: string; doctorName:
 
   const fetchConsultations = async () => {
     try {
-      const response = await fetch(`http://localhost:8000/doctor/consultations/${doctorId}`);
+      const response = await fetch(`https://ensembrain-ai.onrender.com/doctor/consultations/${doctorId}`);
       const data = await response.json();
       if (data.status === "success") {
         setConsultations(data.consultations);
@@ -890,7 +890,7 @@ function DashboardView({ doctorId, doctorName }: { doctorId: string; doctorName:
                         <button
                           onClick={(e) => {
                             e.stopPropagation();
-                            window.open(`http://localhost:8000/download-report/${consultation.report_id}`, '_blank');
+                            window.open(`https://ensembrain-ai.onrender.com/download-report/${consultation.report_id}`, '_blank');
                           }}
                           className="px-4 py-2 rounded-lg border border-blue-200 text-blue-600 hover:bg-blue-50 dark:border-gray-700 dark:text-blue-300 flex items-center gap-2 justify-center"
                         >
@@ -960,7 +960,7 @@ function AppointmentsView({ doctorId }: { doctorId: string }) {
 
   const fetchAppointments = async () => {
     try {
-      const response = await fetch(`http://localhost:8000/doctor/${doctorId}/appointments`);
+      const response = await fetch(`https://ensembrain-ai.onrender.com/doctor/${doctorId}/appointments`);
       const data = await response.json();
       if (data.status === "success") {
         setAppointments(data.appointments);
@@ -976,7 +976,7 @@ function AppointmentsView({ doctorId }: { doctorId: string }) {
   const handleStatusUpdate = async (appointmentId: string, newStatus: string) => {
     try {
       const response = await fetch(
-        `http://localhost:8000/appointment/${appointmentId}/status?status=${newStatus}`,
+        `https://ensembrain-ai.onrender.com/appointment/${appointmentId}/status?status=${newStatus}`,
         { method: "PUT" }
       );
       

@@ -245,7 +245,7 @@
 //     const patientEmail = localStorage.getItem("patient_email");
 //     if (patientEmail) {
 //       axios
-//         .get(`http://localhost:8000/patient/profile/${patientEmail}`, {
+//         .get(`https://ensembrain-ai.onrender.com/patient/profile/${patientEmail}`, {
 //           headers: { Authorization: `Bearer ${token}` },
 //         })
 //         .then((res) => {
@@ -263,7 +263,7 @@
 //     setSessionId(storedSessionId);
 
 //     axios
-//       .get(`http://localhost:8000/result/${storedSessionId}`, {
+//       .get(`https://ensembrain-ai.onrender.com/result/${storedSessionId}`, {
 //         headers: { Authorization: `Bearer ${token}` },
 //       })
 //       .then((res) => {
@@ -304,7 +304,7 @@
 //       const loadChatHistory = async () => {
 //         try {
 //           const token = localStorage.getItem("token");
-//           const response = await axios.get(`http://localhost:8000/chat/history/${sessionId}`, {
+//           const response = await axios.get(`https://ensembrain-ai.onrender.com/chat/history/${sessionId}`, {
 //             headers: { Authorization: `Bearer ${token}` }
 //           });
           
@@ -328,7 +328,7 @@
 //     if (!userDetails || !result) return;
 
 //     try {
-//       const response = await axios.get("http://localhost:8000/doctors/match", {
+//       const response = await axios.get("https://ensembrain-ai.onrender.com/doctors/match", {
 //         params: {
 //           tumor_type: result.prediction.predicted_class,
 //           location: userDetails.location,
@@ -353,7 +353,7 @@
 //     setSelectedDoctorId(doctorId);
 
 //     try {
-//       const response = await axios.post("http://localhost:8000/consultation/request", {
+//       const response = await axios.post("https://ensembrain-ai.onrender.com/consultation/request", {
 //         doctor_id: doctorId,
 //         patient_name: userDetails.name,
 //         patient_email: userDetails.email || "patient@example.com",
@@ -408,7 +408,7 @@
 //     try {
 //       const token = localStorage.getItem("token");
 //       const response = await axios.post<ApiResponse>(
-//         "http://localhost:8000/chat",
+//         "https://ensembrain-ai.onrender.com/chat",
 //         {
 //           message: chatInput,
 //           session_id: sessionId,
@@ -459,7 +459,7 @@
 //     };
     
 //     const response = await axios.post(
-//       "http://localhost:8000/generate-report",
+//       "https://ensembrain-ai.onrender.com/generate-report",
 //       payload,
 //       { 
 //         headers: { 
@@ -471,7 +471,7 @@
 //     );
 
 //     if (response.data.status === "success") {
-//       const downloadUrl = `http://localhost:8000${response.data.download_url}`;
+//       const downloadUrl = `https://ensembrain-ai.onrender.com${response.data.download_url}`;
 //       window.open(downloadUrl, '_blank');
 //       setReportError(null);
 //     }
@@ -1167,7 +1167,7 @@
 //     if (storedSessionId) {
 //       setSessionId(storedSessionId);
 //       axios
-//         .get(`http://localhost:8000/result/${storedSessionId}`, {
+//         .get(`https://ensembrain-ai.onrender.com/result/${storedSessionId}`, {
 //           headers: { Authorization: `Bearer ${token}` },
 //         })
 //         .then((res) => {
@@ -1221,7 +1221,7 @@
 //     try {
 //       const token = localStorage.getItem("token");
 //       const response = await axios.post(
-//         "http://localhost:8000/generate-report",
+//         "https://ensembrain-ai.onrender.com/generate-report",
 //         { session_id: sessionId, patient_email: patientEmail },
 //         { 
 //           headers: { 
@@ -1233,7 +1233,7 @@
 //       );
 
 //       if (response.data.status === "success") {
-//         const downloadUrl = `http://localhost:8000${response.data.download_url}`;
+//         const downloadUrl = `https://ensembrain-ai.onrender.com${response.data.download_url}`;
 //         window.open(downloadUrl, '_blank');
 //       }
 //     } catch (err: any) {
@@ -1256,7 +1256,7 @@
 //     try {
 //       const token = localStorage.getItem("token");
 //       const response = await axios.post<ApiResponse>(
-//         "http://localhost:8000/chat",
+//         "https://ensembrain-ai.onrender.com/chat",
 //         {
 //           message: chatInput,
 //           session_id: sessionId,
@@ -1281,7 +1281,7 @@
 //     if (!userDetails || !result) return;
 
 //     try {
-//       const response = await axios.get("http://localhost:8000/doctors/match", {
+//       const response = await axios.get("https://ensembrain-ai.onrender.com/doctors/match", {
 //         params: {
 //           tumor_type: result.prediction.predicted_class,
 //           location: userDetails.location,
@@ -1306,7 +1306,7 @@
 //     setSelectedDoctorId(doctorId);
 
 //     try {
-//       const response = await axios.post("http://localhost:8000/consultation/request", {
+//       const response = await axios.post("https://ensembrain-ai.onrender.com/consultation/request", {
 //         doctor_id: doctorId,
 //         patient_name: userDetails.name,
 //         patient_email: userDetails.email || "patient@example.com",
@@ -2013,7 +2013,7 @@ export default function AnalysisPage() {
     if (storedSessionId) {
       setSessionId(storedSessionId);
       axios
-        .get(`http://localhost:8000/result/${storedSessionId}`, {
+        .get(`https://ensembrain-ai.onrender.com/result/${storedSessionId}`, {
           headers: { Authorization: `Bearer ${token}` },
         })
         .then((res) => {
@@ -2136,7 +2136,7 @@ export default function AnalysisPage() {
     try {
       const token = localStorage.getItem("token");
       const response = await axios.post(
-        "http://localhost:8000/generate-report",
+        "https://ensembrain-ai.onrender.com/generate-report",
         { session_id: sessionId, patient_email: patientEmail },
         { 
           headers: { 
@@ -2148,7 +2148,7 @@ export default function AnalysisPage() {
       );
 
       if (response.data.status === "success") {
-        const downloadUrl = `http://localhost:8000${response.data.download_url}`;
+        const downloadUrl = `https://ensembrain-ai.onrender.com${response.data.download_url}`;
         window.open(downloadUrl, '_blank');
       }
     } catch (err: any) {
@@ -2171,7 +2171,7 @@ export default function AnalysisPage() {
     try {
       const token = localStorage.getItem("token");
       const response = await axios.post<ApiResponse>(
-        "http://localhost:8000/chat",
+        "https://ensembrain-ai.onrender.com/chat",
         {
           message: chatInput,
           session_id: sessionId,
@@ -2196,7 +2196,7 @@ export default function AnalysisPage() {
     if (!userDetails || !result) return;
 
     try {
-      const response = await axios.get("http://localhost:8000/doctors/match", {
+      const response = await axios.get("https://ensembrain-ai.onrender.com/doctors/match", {
         params: {
           tumor_type: result.prediction.predicted_class,
           location: userDetails.location,
@@ -2221,7 +2221,7 @@ export default function AnalysisPage() {
     setSelectedDoctorId(doctorId);
 
     try {
-      const response = await axios.post("http://localhost:8000/consultation/request", {
+      const response = await axios.post("https://ensembrain-ai.onrender.com/consultation/request", {
         doctor_id: doctorId,
         patient_name: userDetails.name,
         patient_email: userDetails.email || "patient@example.com",

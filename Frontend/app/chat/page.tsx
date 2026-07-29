@@ -335,7 +335,7 @@ export default function ChatPage() {
     try {
       const token = localStorage.getItem("token");
       const response = await axios.post<ApiResponse>(
-        "http://localhost:8000/chat",
+        "https://ensembrain-ai.onrender.com/chat",
         {
           message: chatInput,
           session_id: sessionId,

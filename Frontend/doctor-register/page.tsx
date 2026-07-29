@@ -61,7 +61,7 @@ export default function DoctorRegisterPage() {
     setIsLoading(true);
 
     try {
-      const response = await axios.post("http://localhost:8000/doctor/register", {
+      const response = await axios.post("https://ensembrain-ai.onrender.com/doctor/register", {
         email: formData.email,
         password: formData.password,
         name: formData.name,
