@@ -20,6 +20,9 @@ import hashlib
 from datetime import datetime
 import json
 
+from download_models import download_models
+download_models()
+
 from database import (
     create_doctor, get_doctor_by_email, get_doctor_by_id, get_all_doctors,
     match_doctors, create_consultation, get_consultation, get_consultations_by_doctor,
