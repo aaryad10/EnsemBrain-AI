@@ -39,20 +39,6 @@ As a result:
 
 ---
 
-# 📸 Screenshots
-
-> *(Add screenshots here)*
-
-- Landing Page
-- MRI Upload
-- AI Prediction
-- Grad-CAM Visualization
-- Tumor Segmentation
-- Clinical Report
-- Doctor Consultation Dashboard
-
----
-
 # 🎯 Features
 
 ## AI Diagnosis
