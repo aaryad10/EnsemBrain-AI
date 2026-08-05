@@ -1,136 +1,347 @@
-# 🧠 EnsemBrain – Brain Tumor Detection and Analysis
+# 🧠 EnsemBrain AI
+### AI-Powered Brain Tumor Detection, Segmentation & Clinical Decision Support
 
-A deep learning-based web application that detects and analyzes brain tumors using ensemble models (EfficientNet + ResNet).
-It features a FastAPI backend with TensorFlow and a modern Next.js frontend.
+[![Python](https://img.shields.io/badge/Python-3.11-blue.svg)]()
+[![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green)]()
+[![React](https://img.shields.io/badge/React-Frontend-61DAFB)]()
+[![TensorFlow](https://img.shields.io/badge/TensorFlow-DeepLearning-orange)]()
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)]()
 
----
+An end-to-end AI platform that assists clinicians and patients by combining **Deep Learning**, **Explainable AI**, **Medical Image Segmentation**, and **Generative AI** into a single workflow.
 
-## ✨ Features
-
-- 🧬 **Deep Learning Ensemble:** Combines EfficientNet and ResNet models for improved accuracy.
-- 📊 **Interactive Frontend:** Built with Next.js + TailwindCSS.
-- ⚡ **FastAPI Backend:** Handles model inference and PDF report generation.
-- 🧾 **Automatic Report Generator:** Uses `reportlab` to create detailed diagnostic reports.
-- ☁️ **Upload & Analyze:** Users can upload MRI images and get instant predictions.
-- 🔐 **User Management & Admin Dashboard:** For secure analysis history and access control.
+Users can upload MRI scans, receive AI-powered tumor classification, visualize Grad-CAM explanations, generate clinical reports, and securely manage their medical history.
 
 ---
 
-## 📁 Project Structure
+# 🚀 Live Demo
+
+### Frontend
+https://ensem-brain-fhqcv4h9l-aaryad10s-projects.vercel.app/
+
+### Backend
+https://ensembrain-ai.onrender.com/
+
+---
+
+# ⚠️ Deployment Note
+
+The deployed application currently runs on free-tier infrastructure.
+
+The trained ensemble models (~1GB) exceed the memory and storage limits provided by the hosting platform.
+
+As a result:
+
+- UI is fully accessible
+- Backend APIs are deployed
+- Live inference may not function on the hosted version
+- Complete source code is available
+- Project runs locally without these limitations
+
+---
+
+# 📸 Screenshots
+
+> *(Add screenshots here)*
+
+- Landing Page
+- MRI Upload
+- AI Prediction
+- Grad-CAM Visualization
+- Tumor Segmentation
+- Clinical Report
+- Doctor Consultation Dashboard
+
+---
+
+# 🎯 Features
+
+## AI Diagnosis
+
+- Brain Tumor Classification
+- Ensemble Learning
+- Multi-class Prediction
+- Confidence Score
+
+Supported Classes
+
+- Glioma
+- Meningioma
+- Pituitary Tumor
+- No Tumor
+
+---
+
+## Explainable AI
+
+- Grad-CAM Heatmaps
+- Prediction Explanation
+- Visual Attention Maps
+
+---
+
+## Medical Image Processing
+
+- U-Net Segmentation
+- Tumor Mask Generation
+- Area Estimation
+- Tumor Coverage
+
+---
+
+## AI Generated Clinical Report
+
+Automatically generates
+
+- Diagnosis Summary
+- Clinical Findings
+- Suggested Next Steps
+- Confidence Analysis
+
+---
+
+## Doctor Consultation
+
+- Browse Specialists
+- Appointment Booking
+- Secure Report Sharing
+
+---
+
+## Medical History
+
+- Previous MRI Reports
+- AI Predictions
+- Clinical Reports
+- Consultation History
+
+---
+
+# 🏗 System Architecture
+
+```text
+
+              React Frontend
+                     │
+                     ▼
+               FastAPI Backend
+                     │
+     ┌───────────────┼───────────────┐
+     ▼               ▼               ▼
+
+Classification    Segmentation     Gemini AI
+ResNet50          U-Net            Clinical Report
+EfficientNetB2
+
+     ▼               ▼               ▼
+
+ Prediction     Tumor Mask     AI Summary
+
+         ▼
+
+ PostgreSQL / Database
 
 ```
-PROJECT
-├── Backend/
-│   ├── main.py
-│   ├── models/
-│   ├── utils.py
-│   ├── requirements.txt
-│   └── ...
-│
-├── Frontend/
-│   ├── app/
-│   ├── components/
-│   ├── public/
-│   ├── package.json
-│   └── ...
-│
-├── Final_Ensemble_model/
-│   └── trained models (.h5)   [not tracked in repo — see Model Files section]
-│
-└── BrainTumor-Dataset/
-    ├── Training/
-    └── Testing/                [not tracked in repo]
+
+---
+
+# 🧠 AI Pipeline
+
+```
+MRI Upload
+
+↓
+
+Preprocessing
+
+↓
+
+Ensemble Classification
+
+↓
+
+Grad-CAM Generation
+
+↓
+
+Tumor Segmentation
+
+↓
+
+Tumor Metrics Extraction
+
+↓
+
+Clinical Report Generation
+
+↓
+
+Doctor Consultation
 ```
 
 ---
 
-## 🧠 Model Files
+# 🛠 Tech Stack
 
-The trained model weight files (`.h5` / `.keras`) are **not included in this repository** due to file size limits. Download them from [add your shared drive link here] and place them in `Backend/models/` before running the backend.
+## Frontend
+
+- React
+- TypeScript
+- Tailwind CSS
+
+## Backend
+
+- FastAPI
+- Python
+
+## AI
+
+- TensorFlow
+- ResNet50
+- EfficientNetB2
+- U-Net
+- Grad-CAM
+
+## Database
+
+- PostgreSQL
+- Supabase
+
+## APIs
+
+- Gemini API
 
 ---
 
-## 🚀 How to Run
+# 📊 AI Models
 
-### 🖥️ Backend (FastAPI)
+## Classification
+
+Model Ensemble
+
+- ResNet50
+- EfficientNetB2
+
+Technique
+
+Soft Voting Ensemble
+
+Output
+
+- Glioma
+- Meningioma
+- Pituitary
+- No Tumor
+
+---
+
+## Segmentation
+
+Model
+
+U-Net
+
+Outputs
+
+- Tumor Mask
+- Area
+- Coverage
+- Shape
+
+---
+
+# 🔬 Explainable AI
+
+Unlike traditional black-box medical AI systems, EnsemBrain provides explainability through Grad-CAM visualization.
+
+Clinicians can inspect the regions responsible for the model's prediction before making decisions.
+
+---
+
+# 📁 Project Structure
+
+```
+EnsemBrain-AI/
+
+frontend/
+
+backend/
+
+models/
+
+classification/
+
+segmentation/
+
+api/
+
+utils/
+
+reports/
+
+assets/
+
+README.md
+
+```
+
+---
+
+# ⚙️ Local Setup
+
+Clone repository
 
 ```bash
-cd Backend
-.\venv\Scripts\activate
+git clone https://github.com/aaryad10/EnsemBrain-AI.git
+```
+
+Install Backend
+
+```bash
 pip install -r requirements.txt
-python -m uvicorn main:app --reload
 ```
 
-Create a `.env` file inside `Backend/` (not committed to git) with the required environment variables — ask a teammate for the values, or check `.env.example` if one is provided.
-
-### 🖥️ Frontend (Next.js)
+Run Backend
 
 ```bash
-cd Frontend
+uvicorn main:app --reload
+```
+
+Frontend
+
+```bash
 npm install
 npm run dev
 ```
 
-Then visit: http://localhost:3000
+---
+
+# 📈 Future Roadmap
+
+- Multi-modal Diagnosis
+- DICOM Support
+- 3D MRI Analysis
+- Multi-language Reports
+- PACS Integration
+- Federated Learning
+- Hospital Dashboard
 
 ---
 
-## 🗄️ Data Model (CSV-backed storage)
+# 👨‍💻 Author
 
-The backend persists data using CSV files in `Backend/`. Schemas below use placeholder example values only — no real user data.
+### Aarya Deshpande
 
-**1. `users.csv`**
-```
-email,password_hash,role,name,age,gender,phone,location,registration_date
-jane.doe@example.com,<hashed_password>,patient,Jane Doe,28,Female,0000000000,Pune,2026-01-01 10:00:00
-```
+B.Tech Computer Science (Artificial Intelligence)
 
-**2. `doctors.csv`**
-```
-doctor_id,email,password_hash,name,specialization,location,city,state,experience_years,qualification,consultation_fee,available,phone,registration_date,verified
-DOC-EXAMPLE1,doctor.example@example.com,<hashed_password>,Dr. John Smith,Neurosurgeon,Example Hospital,Pune,Maharashtra,10,"MBBS, MD",1000.0,True,0000000000,2026-01-01 10:00:00,False
-```
-
-**3. `consultations.csv`**
-```
-consultation_id,patient_name,patient_email,patient_age,patient_gender,patient_phone,doctor_id,tumor_type,confidence,report_id,status,created_at,free_until,is_paid,session_id
-CONS-EXAMPLE1,Jane Doe,jane.doe@example.com,28,Female,0000000000,DOC-EXAMPLE1,meningioma,0.80,,active,2026-01-01 10:00:00,2026-01-04 10:00:00,False,<session_uuid>
-```
-
-**4. `messages.csv`**
-```
-message_id,consultation_id,sender_type,sender_id,message,timestamp,read
-MSG-EXAMPLE1,CONS-EXAMPLE1,patient,jane.doe@example.com,Hello,2026-01-01 10:01:00,True
-```
-
-**5. `patient_scans.csv`**
-```
-scan_id,patient_email,session_id,predicted_class,confidence,heatmap_path,segmentation_path,report_id,scan_date,tumor_metrics
-SCAN-EXAMPLE1,jane.doe@example.com,<session_uuid>,meningioma,0.80,uploads/<file>_heatmap.png,uploads/<file>_segmentation.png,,2026-01-01 10:00:00,"{...tumor metrics JSON...}"
-```
-
-**6. `doctor_availability.csv`**
-```
-doctor_id,day_of_week,start_time,end_time,break_start,break_end,slot_duration_minutes
-DOC-EXAMPLE1,0,09:00,18:00,13:00,14:00,30
-```
-
-**7. `appointments.csv`**
-```
-appointment_id,consultation_id,doctor_id,patient_email,patient_name,appointment_date,appointment_time,duration_minutes,status,created_at,notes
-APT-EXAMPLE1,CONS-EXAMPLE1,DOC-EXAMPLE1,jane.doe@example.com,Jane Doe,2026-01-02,11:30,30,completed,2026-01-01 10:00:00,Example note
-```
-
-**8. `chat_history.csv`**
-```
-session_id,patient_email,role,content,timestamp
-<session_uuid>,jane.doe@example.com,assistant,"Example assistant response text...",2026-01-01 10:00:00
-```
-
-> ⚠️ **Note on real data:** Any real patient/doctor data generated locally while testing (in `users.csv`, `consultations.csv`, `chat_history.csv`, `Backend/reports/`, `Backend/uploads/`, etc.) should **never** be committed to git — these files are gitignored intentionally. Treat all locally generated data as confidential.
+- GitHub: https://github.com/aaryad10
+- LinkedIn: https://linkedin.com/in/aarya-d10
 
 ---
 
-## 🤝 Contributing
+# 📜 License
 
-This is a team project — pull the repo, install dependencies per the steps above, and request the `.env` values and model files from a teammate before running locally.
+MIT License
+
+---
+
+# ⭐ If you found this project interesting, consider giving it a star.
