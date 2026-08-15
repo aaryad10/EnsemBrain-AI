@@ -55,6 +55,10 @@ Supported Classes
 - Pituitary Tumor
 - No Tumor
 
+Confusion Matrix
+
+<img width="799" height="668" alt="image" src="https://github.com/user-attachments/assets/dada6923-8193-498c-9686-d3cfaffadd0b" />
+
 ---
 
 ## Explainable AI
