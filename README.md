@@ -330,7 +330,7 @@ B.Tech Computer Science (Artificial Intelligence)
 
 # 📜 License
 
-MIT License
+--
 
 ---
 
